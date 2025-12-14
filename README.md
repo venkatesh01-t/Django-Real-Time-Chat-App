@@ -1,4 +1,4 @@
-# Django-Real-Time-Chat-App
+# Django-Real-Time-Chat-App & P2P File Transfer 
 Here’s a **clean, properly formatted `README.md`** you can directly copy and use in your project. I’ve organized the sections, fixed formatting issues, and made it GitHub-ready.
 
 ---
